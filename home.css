@@ -1,0 +1,383 @@
+* {
+    max-width: 1280px;
+    font-size: 16px;
+    margin: 0px;
+    padding: 0px;
+    /* border: 2px solid red; */
+
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+
+}
+
+.mobile-nav {
+    display: none;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 1em;
+}
+
+.logo-img {
+    /* border: 2px solid red; */
+    height: 2.5em;
+    width: 2em;
+}
+
+.logo-img img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.nav-list {
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 3em;
+    font-size: 18px;
+    list-style: none;
+}
+
+.respo {
+    /* border: 2px solid red; */
+    display: none;
+}
+
+
+.hero {
+    /* border: 2px solid red; */
+
+    background-image: url(./assets/Untitled\ design\ \(1\).png);
+    height: 50em;
+    width: 100%;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+
+}
+
+.hero-left-text {
+    /* border: 2px solid red; */
+    position: absolute;
+    left: 2em;
+    top: 18em;
+    text-align: end;
+    font-size: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    font-weight: normal;
+}
+
+.hero-left-text h5 {
+    text-align: start;
+    font-size: 1em;
+}
+
+.hero-left-text-name h2 {
+    font-size: 4em;
+}
+
+.hero-left-text-name h4 {
+    font-size: 1.5em;
+
+}
+
+/* hero-right-social-icon  */
+.hero-right-social-icon {
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    padding: 2em;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 40%;
+
+}
+
+.hero-right-social-icon i {
+    font-size: 2.5em;
+}
+
+.instagram {
+    color: red;
+}
+
+.linkedin {
+    color: blue;
+}
+
+/* connect section  */
+.connect {
+    /* border: 2px solid red; */
+    margin: 0.5em 0em 0em 4em;
+    background-color: black;
+    color: white;
+    border-top-left-radius: 4em;
+    border-top-right-radius: 4em;
+    padding: 1em;
+}
+
+.connect a {
+    color: white;
+}
+
+.connect-head {
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.connect-head p {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.connect-head button {
+    background-color: orange;
+    font-size: 1em;
+    padding: 0.5em;
+    border-radius: 1em;
+}
+
+.connect-contains {
+    /* border: 2px solid red; */
+    padding: 1em;
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+}
+
+.connect-details {
+    /* border: 2px solid red    ; */
+    width: 45%;
+
+}
+
+
+
+.connect-detail-name {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 1em;
+}
+
+.connect-detail-name img {
+    border-radius: 100%;
+}
+
+.connect-detail-name h4 {
+    font-size: 1.7em;
+}
+
+.connect-details p {
+    font-size: 1em;
+    font-weight: normal;
+    margin: 1.5em 0 1em 0;
+}
+
+.connect-social-icon {
+    /* border: 2px solid red; */
+    display: flex;
+    gap: 0.4em;
+}
+
+.connect-social-icon i {
+    font-size: 2em;
+}
+
+
+.connecting-ways {
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    padding: 0em 2em;
+}
+
+.connecting-ways p {
+    color: orange;
+    font-size: 1.3em;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.navigation a {
+    font-size: 1em;
+}
+
+.connecting-ways input {
+    padding: 1em;
+}
+
+.input-email input {
+    font-size: 1em;
+}
+
+.input-email {
+    position: relative;
+}
+
+.input-email i {
+    position: absolute;
+    background-color: orange;
+    padding: 1.1em;
+    right: 0;
+    top: 0.14em;
+    color: red;
+}
+
+.slider {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.slider-container {
+    padding: 2em;
+    margin: 1em;
+}
+
+.slider-container h2 {
+
+    font-size: 4em;
+    text-align: center;
+}
+
+/* slider  */
+
+.image {
+    width: 35vw;
+    height:auto;
+    margin: 1em 0em;
+    /* border: 2px solid red; */
+    overflow: hidden;
+}
+
+.image img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+.login , .landing-page{
+    width: 40vw;
+    height: auto;
+}
+
+.calculator {
+    grid-row: 2 span;
+}
+.clock{
+  grid-column: 2 span;
+  width: 100vw;
+
+}
+.
+/* small mobile  */
+@media (max-width:360px) {
+    /* font-size: 12px; */
+
+    .hero-left-text {
+        /* border: 2px solid red; */
+        gap: 1em;
+        left: 0em;
+        top: 0.5em;
+    }
+
+    .hero-left-text-name h2 {
+        font-size: 1em;
+        text-align: start;
+    }
+
+
+    .hero-right-social-icon i {
+        /* border: 2px solid black; */
+        font-size: 1.5em;
+    }
+
+
+}
+
+/* tablets  */
+@media (max-width:768px) {
+    * {
+        font-size: 14px;
+        /* padding: 2em; */
+    }
+
+    .nav-list {
+        /* background-color: orange; */
+        display: none;
+    }
+
+    .respo {
+        display: flex;
+        flex-direction: column;
+        gap: 2em;
+    }
+
+    .mobile-nav {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        /* justify-content: end; */
+        position: absolute;
+        right: 0.5em;
+        top: 4em;
+        background-color: yellow;
+    }
+
+    .hero-left-text {
+        /* border: 2px solid red; */
+        left: 0.5em;
+        top: 19em;
+    }
+
+    .hero-left-text-name h2 {
+        font-size: 2.5em;
+    }
+
+    .hero-right-social-icon {
+        /* border: 2px solid black; */
+        left: 0;
+        top: 50%;
+    }
+
+    .connect-contains {
+        /* border: 2px solid red; */
+        padding: 1em;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+    .connecting-ways-conatin {
+        display: flex;
+        flex-direction: row;
+        margin-top: 2em;
+        align-items: normal;
+    }
+
+}
